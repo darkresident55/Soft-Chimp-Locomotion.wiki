@@ -5,22 +5,19 @@ Here are Some Basics of the Soft Chimp Motion
 
 # To Teleport The Chimp To Another Area
 
-**First, Disable The Locomotion Movement**
-.
+**First, Disable The Locomotion Movement
 `MotionSettings.Instance.locomotionEnabledState = MotionSettings.LocomotionState.Disabled;`
 
-**Then Move Chimp To New Location**
-.
+## Then Move Chimp To New Location
 `GameObjectNameHere.position = TeleportationObjectNameHere.position;`
 
-**And then Enable Locomotion Movement**
-.
+## And then Enable Locomotion Movement
 `MotionSettings.Instance.locomotionEnabledState = MotionSettings.LocomotionState.Enabled;`
 
 
 # To Turn Off Gravity In the Chimp
 
-**First, Grab the Chimps Locomotion and Rigidbody by Calling There Components**
+## First, Grab the Chimps Locomotion and Rigidbody by Calling There Components
 .
 `YourPublicObjectNameForRigidBody = GameObject.Find("Chimp").GetComponent<Rigidbody>();`
 `YourPublicObjectNameForThePlayer = GameObject.Find("Chimp").GetComponent<SoftChimpMotion.MotionSettings>();`
