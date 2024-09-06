@@ -23,22 +23,20 @@ Here are Some Basics of the Soft Chimp Motion
 
 # Toggle the Gravity Using the Collision or By Using Other References Or Triggers
 
-## Turn Off Gravity
-private void OnTriggerEnter(Collider other)
-{
-    if (other.CompareTag("Body"))
-    {
-        chimpRigidBody.useGravity = false;
-        motionSettings.inWaterOrSpace = true;
-    }
-}
+# Turn Off Gravity
 
-## Turn On Gravity
-private void OnTriggerExit(Collider other)
-{
-    if (other.CompareTag("Body"))
-    {
-        chimpRigidBody.useGravity = true;
-        motionSettings.inWaterOrSpace = false;
-    }
-}
+## Call the Collision Enter
+`private void OnTriggerEnter(Collider other)`
+
+## Use these to Disable the Locomotion Gravity
+`chimpRigidBody.useGravity = false;`
+`motionSettings.inWaterOrSpace = true;`
+
+# Turn On Gravity
+
+## Call the Collision Exit
+`private void OnTriggerExit(Collider other)`
+
+## Use these to Disable the Locomotion Gravity
+`chimpRigidBody.useGravity = true;`
+`motionSettings.inWaterOrSpace = false;`
