@@ -46,3 +46,6 @@ Here are Some Basics of the Soft Chimp Motion
 `motionSettings.inWaterOrSpace = false;`
 # This Will Enable the Bool Here
 ![image](https://github.com/user-attachments/assets/a0c7b3d4-574a-450c-b4e1-03f08b1fe52d)
+
+# Change Movement Profile ( V9.6 and Up )
+_Just Use the Movement Switcher that Comes with the Movement lol_
