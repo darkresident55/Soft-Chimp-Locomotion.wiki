@@ -12,9 +12,8 @@ Same Process But it Needs to Be Done Through the movement Switcher Prefab
 
 # Making the Movement Settings ( 9.6 and Higher )
 ![image](https://github.com/user-attachments/assets/a5b09729-cab6-48fb-86d1-c0d72e85a6a8)
+
 To Make Your Own Movement, The Best Options I suggest Tweaking are The Below Option's
-
-
 ![image](https://github.com/user-attachments/assets/37c4bf4d-6cff-4bb8-8649-6d2607b5ec05)
 ![image](https://github.com/user-attachments/assets/bc26b412-d154-4191-872a-581ca7f951c2)
 ![image](https://github.com/user-attachments/assets/85654408-fc9c-4da9-87ca-d8bf232d4364)
