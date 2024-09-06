@@ -25,8 +25,8 @@ Here are Some Basics of the Soft Chimp Motion
 
 # Turn Off Gravity
 
-## Call the Collision Enter
-`private void OnTriggerEnter(Collider other)`
+## Call the Collision Exit
+`private void OnTriggerExit(Collider other)`
 
 ## Use these to Disable the Locomotion Gravity
 `chimpRigidBody.useGravity = false;`
@@ -34,9 +34,9 @@ Here are Some Basics of the Soft Chimp Motion
 
 # Turn On Gravity
 
-## Call the Collision Exit
-`private void OnTriggerExit(Collider other)`
+## Call the Collision Enter
+`private void OnTriggerEnter(Collider other)`
 
-## Use these to Disable the Locomotion Gravity
+## Use these to Enable the Locomotion Gravity
 `chimpRigidBody.useGravity = true;`
 `motionSettings.inWaterOrSpace = false;`
